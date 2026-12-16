@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aprendendo HTML</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #EAF3FF;
+            color: #183B63;
+            font-size: 14px;
+        }
+
+        header {
+            background-color: #123B70;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        header h1 {
+            font-size: 23px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 13px;
+        }
+
+        nav {
+            background-color: #205B9B;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 13px;
+        }
+
+        nav a:hover {
+            color: #BBD9FF;
+        }
+
+        section {
+            background-color: white;
+            width: 90%;
+            max-width: 850px;
+            margin: 15px auto;
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #1763A6;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .exemplo {
+            background-color: #DCEBFF;
+            padding: 12px;
+            border-left: 4px solid #1763A6;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .exemplo h3 {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        button {
+            background-color: #1763A6;
+            color: white;
+            padding: 9px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #123B70;
+        }
+
+        footer {
+            background-color: #123B70;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>💻 Aprendendo HTML</h1>
+        <p>Aprenda programação do zero!</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#tags">Tags HTML</a>
+        <a href="#exemplos">Exemplos</a>
+    </nav>
+
+    <section id="inicio">
+        <h2>Bem-vindo!</h2>
+        <p>
+            Descubra o mundo da programação e aprenda
+            a criar suas próprias páginas na internet.
+        </p>
+    </section>
+
+    <section id="sobre">
+        <h2>O que é HTML?</h2>
+        <p>
+            HTML significa HyperText Markup Language.
+            É uma linguagem de marcação utilizada para
+            estruturar páginas da internet.
+        </p>
+        <p>
+            Com HTML podemos adicionar títulos,
+            textos, imagens e links.
+        </p>
+    </section>
+
+    <section id="tags">
+        <h2>Principais tags HTML</h2>
+
+        <div class="exemplo">
+            <h3>&lt;h1&gt; - Título</h3>
+            <p>Utilizada para criar títulos principais.</p>
+        </div>
+
+        <div class="exemplo">
+            <h3>&lt;p&gt; - Parágrafo</h3>
+            <p>Utilizada para adicionar textos.</p>
+        </div>
+
+        <div class="exemplo">
+            <h3>&lt;img&gt; - Imagem</h3>
+            <p>Utilizada para adicionar imagens.</p>
+        </div>
+
+        <div class="exemplo">
+            <h3>&lt;a&gt; - Link</h3>
+            <p>Utilizada para criar links.</p>
+        </div>
+    </section>
+
+    <section id="exemplos">
+        <h2>Meu primeiro código</h2>
+
+        <div class="exemplo">
+            <p>&lt;h1&gt;Olá, mundo!&lt;/h1&gt;</p>
+            <p>&lt;p&gt;Estou aprendendo HTML!&lt;/p&gt;</p>
+        </div>
+
+        <button onclick="alert('Parabéns! Continue aprendendo!')">
+            Clique aqui!
+        </button>
+    </section>
+
+    <footer>
+        <p>Aprendendo HTML  - 2026</p>
+    </footer>
+
+</body>
+</html>
